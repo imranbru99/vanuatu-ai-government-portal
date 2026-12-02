@@ -1,0 +1,556 @@
+{
+  "name": "Vanuatu",
+  "slug": "vanuatu",
+  "iso2": "VU",
+  "accent": "#009543",
+  "capital": "Port Vila",
+  "officialName": "Republic of Vanuatu",
+  "tagline": "Port Vila cabinet under Prime Minister Jotham Napat",
+  "population": "≈330,000",
+  "departmentsOnline": 9,
+  "languages": [
+    "Bislama",
+    "English",
+    "French"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Follows the Port Vila cabinet under Prime Minister Jotham Napat",
+    "Uses the six provinces and their islands",
+    "Separates lands from internal affairs"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "foreign",
+    "internal",
+    "justice"
+  ],
+  "nationalFocus": "Vila Central Hospital, school selection, and land leases.",
+  "geo": {
+    "levels": [
+      "Province",
+      "Island",
+      "Area council"
+    ],
+    "regions": [
+      {
+        "name": "Shefa",
+        "districts": [
+          {
+            "name": "Efate",
+            "areas": [
+              "Port Vila",
+              "Mele"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sanma",
+        "districts": [
+          {
+            "name": "Espiritu Santo",
+            "areas": [
+              "Luganville"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tafea",
+        "districts": [
+          {
+            "name": "Tanna",
+            "areas": [
+              "Isangel"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Malampa",
+        "districts": [
+          {
+            "name": "Malekula",
+            "areas": [
+              "Lakatoro"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Penama",
+        "districts": [
+          {
+            "name": "Pentecost",
+            "areas": [
+              "Saratamata"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Torba",
+        "districts": [
+          {
+            "name": "Vanua Lava",
+            "areas": [
+              "Sola"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Parliamentary republic. The president is a ceremonial head of state. Parliament elects the prime minister.",
+  "executive": "Checked 2 December 2026: Nikenike Vurobaravu is president. Jotham Napat has been prime minister since 11 February 2025.",
+  "repoDescription": "Citizen desk for Vanuatu following the Port Vila cabinet under Prime Minister Jotham Napat and President Nikenike Vurobaravu, including health, education and lands. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.gov.vu/",
+    "https://parliament.gov.vu/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry runs Vila Central Hospital and the provincial health services.",
+      "services": [
+        {
+          "name": "Vila Central Hospital referral",
+          "description": "Vila Central Hospital referral is handled by Ministry of Health for a resident of Vanuatu."
+        },
+        {
+          "name": "Provincial clinic record",
+          "description": "Provincial clinic record is handled by Ministry of Health for a resident of Vanuatu."
+        },
+        {
+          "name": "Public-health notice",
+          "description": "Public-health notice is handled by Ministry of Health for a resident of Vanuatu."
+        }
+      ],
+      "commonIssues": [
+        "Vila Central Hospital referral does not show the applicant in Vanuatu",
+        "Provincial clinic record was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health record"
+      ],
+      "documentTips": [
+        "Start Vila Central Hospital referral only after the identity document matches the spelling held by Ministry of Health.",
+        "Keep the receipt for Provincial clinic record; local counters in Vanuatu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Vila Central Hospital referral",
+          "steps": [
+            {
+              "title": "Confirm Vila Central Hospital referral",
+              "body": "Check that Ministry of Health is the body that accepts Vila Central Hospital referral for a resident of Vanuatu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Vila Central Hospital referral. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Vila Central Hospital referral and save the reference number. Use it if you later ask about Public-health notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education and Training",
+      "icon": "GraduationCap",
+      "description": "Education and training cover schools, senior secondary selection and the teachers' college.",
+      "services": [
+        {
+          "name": "Senior secondary selection",
+          "description": "Senior secondary selection is handled by Ministry of Education and Training for a resident of Vanuatu."
+        },
+        {
+          "name": "School certificate",
+          "description": "School certificate is handled by Ministry of Education and Training for a resident of Vanuatu."
+        },
+        {
+          "name": "Teacher placement",
+          "description": "Teacher placement is handled by Ministry of Education and Training for a resident of Vanuatu."
+        }
+      ],
+      "commonIssues": [
+        "Senior secondary selection does not show the applicant in Vanuatu",
+        "School certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education and Training record"
+      ],
+      "documentTips": [
+        "Start Senior secondary selection only after the identity document matches the spelling held by Ministry of Education and Training.",
+        "Keep the receipt for School certificate; local counters in Vanuatu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Senior secondary selection",
+          "steps": [
+            {
+              "title": "Confirm Senior secondary selection",
+              "body": "Check that Ministry of Education and Training is the body that accepts Senior secondary selection for a resident of Vanuatu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Senior secondary selection. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Senior secondary selection and save the reference number. Use it if you later ask about Teacher placement."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance and Economic Management",
+      "icon": "Banknote",
+      "description": "Finance covers the budget, customs and inland revenue. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Inland revenue filing",
+          "description": "Inland revenue filing is handled by Ministry of Finance and Economic Management for a resident of Vanuatu."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance and Economic Management for a resident of Vanuatu."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Finance and Economic Management for a resident of Vanuatu."
+        }
+      ],
+      "commonIssues": [
+        "Inland revenue filing does not show the applicant in Vanuatu",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance and Economic Management record"
+      ],
+      "documentTips": [
+        "Start Inland revenue filing only after the identity document matches the spelling held by Ministry of Finance and Economic Management.",
+        "Keep the receipt for Customs declaration; local counters in Vanuatu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inland revenue filing",
+          "steps": [
+            {
+              "title": "Confirm Inland revenue filing",
+              "body": "Check that Ministry of Finance and Economic Management is the body that accepts Inland revenue filing for a resident of Vanuatu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Inland revenue filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Inland revenue filing and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "icon": "Globe",
+      "description": "Foreign affairs runs missions and consular help. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs for a resident of Vanuatu."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Foreign Affairs for a resident of Vanuatu."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Mission appointment is handled by Ministry of Foreign Affairs for a resident of Vanuatu."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Vanuatu",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs.",
+        "Keep the receipt for Document legalisation; local counters in Vanuatu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs is the body that accepts Consular assistance for a resident of Vanuatu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Shield",
+      "description": "Internal affairs covers the police, immigration and civil status. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Passport file",
+          "description": "Passport file is handled by Ministry of Internal Affairs for a resident of Vanuatu."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of Internal Affairs for a resident of Vanuatu."
+        },
+        {
+          "name": "Civil status extract",
+          "description": "Civil status extract is handled by Ministry of Internal Affairs for a resident of Vanuatu."
+        }
+      ],
+      "commonIssues": [
+        "Passport file does not show the applicant in Vanuatu",
+        "Police report was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Internal Affairs record"
+      ],
+      "documentTips": [
+        "Start Passport file only after the identity document matches the spelling held by Ministry of Internal Affairs.",
+        "Keep the receipt for Police report; local counters in Vanuatu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Passport file",
+          "steps": [
+            {
+              "title": "Confirm Passport file",
+              "body": "Check that Ministry of Internal Affairs is the body that accepts Passport file for a resident of Vanuatu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Passport file. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Passport file and save the reference number. Use it if you later ask about Civil status extract."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice and Community Services",
+      "icon": "Scale",
+      "description": "Justice and community services cover the courts, corrections and community services.",
+      "services": [
+        {
+          "name": "Court listing",
+          "description": "Court listing is handled by Ministry of Justice and Community Services for a resident of Vanuatu."
+        },
+        {
+          "name": "Community services referral",
+          "description": "Community services referral is handled by Ministry of Justice and Community Services for a resident of Vanuatu."
+        },
+        {
+          "name": "Corrections visit rule",
+          "description": "Corrections visit rule is handled by Ministry of Justice and Community Services for a resident of Vanuatu."
+        }
+      ],
+      "commonIssues": [
+        "Court listing does not show the applicant in Vanuatu",
+        "Community services referral was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice and Community Services record"
+      ],
+      "documentTips": [
+        "Start Court listing only after the identity document matches the spelling held by Ministry of Justice and Community Services.",
+        "Keep the receipt for Community services referral; local counters in Vanuatu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Court listing",
+          "steps": [
+            {
+              "title": "Confirm Court listing",
+              "body": "Check that Ministry of Justice and Community Services is the body that accepts Court listing for a resident of Vanuatu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Court listing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Court listing and save the reference number. Use it if you later ask about Corrections visit rule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Livestock, Forestry, Fisheries and Biosecurity",
+      "icon": "Wheat",
+      "description": "Agriculture, livestock, forestry, fisheries and biosecurity are one ministry. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Copra support",
+          "description": "Copra support is handled by Ministry of Agriculture, Livestock, Forestry, Fisheries and Biosecurity for a resident of Vanuatu."
+        },
+        {
+          "name": "Biosecurity certificate",
+          "description": "Biosecurity certificate is handled by Ministry of Agriculture, Livestock, Forestry, Fisheries and Biosecurity for a resident of Vanuatu."
+        },
+        {
+          "name": "Fishing note",
+          "description": "Fishing note is handled by Ministry of Agriculture, Livestock, Forestry, Fisheries and Biosecurity for a resident of Vanuatu."
+        }
+      ],
+      "commonIssues": [
+        "Copra support does not show the applicant in Vanuatu",
+        "Biosecurity certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture, Livestock, Forestry, Fisheries and Biosecurity record"
+      ],
+      "documentTips": [
+        "Start Copra support only after the identity document matches the spelling held by Ministry of Agriculture, Livestock, Forestry, Fisheries and Biosecurity.",
+        "Keep the receipt for Biosecurity certificate; local counters in Vanuatu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Copra support",
+          "steps": [
+            {
+              "title": "Confirm Copra support",
+              "body": "Check that Ministry of Agriculture, Livestock, Forestry, Fisheries and Biosecurity is the body that accepts Copra support for a resident of Vanuatu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Copra support. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Copra support and save the reference number. Use it if you later ask about Fishing note."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lands",
+      "name": "Ministry of Lands and Natural Resources",
+      "icon": "Mountain",
+      "description": "Lands covers leases, the land registry and natural resources. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Land lease search",
+          "description": "Land lease search is handled by Ministry of Lands and Natural Resources for a resident of Vanuatu."
+        },
+        {
+          "name": "Survey lodgement",
+          "description": "Survey lodgement is handled by Ministry of Lands and Natural Resources for a resident of Vanuatu."
+        },
+        {
+          "name": "Natural resource permit",
+          "description": "Natural resource permit is handled by Ministry of Lands and Natural Resources for a resident of Vanuatu."
+        }
+      ],
+      "commonIssues": [
+        "Land lease search does not show the applicant in Vanuatu",
+        "Survey lodgement was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Lands and Natural Resources record"
+      ],
+      "documentTips": [
+        "Start Land lease search only after the identity document matches the spelling held by Ministry of Lands and Natural Resources.",
+        "Keep the receipt for Survey lodgement; local counters in Vanuatu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Land lease search",
+          "steps": [
+            {
+              "title": "Confirm Land lease search",
+              "body": "Check that Ministry of Lands and Natural Resources is the body that accepts Land lease search for a resident of Vanuatu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Land lease search. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Land lease search and save the reference number. Use it if you later ask about Natural resource permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "climate",
+      "name": "Ministry of Climate Change Adaptation",
+      "icon": "Leaf",
+      "description": "Climate change adaptation covers disaster response, meteorology and resilience projects.",
+      "services": [
+        {
+          "name": "Cyclone assessment",
+          "description": "Cyclone assessment is handled by Ministry of Climate Change Adaptation for a resident of Vanuatu."
+        },
+        {
+          "name": "Met warning",
+          "description": "Met warning is handled by Ministry of Climate Change Adaptation for a resident of Vanuatu."
+        },
+        {
+          "name": "Resilience project",
+          "description": "Resilience project is handled by Ministry of Climate Change Adaptation for a resident of Vanuatu."
+        }
+      ],
+      "commonIssues": [
+        "Cyclone assessment does not show the applicant in Vanuatu",
+        "Met warning was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Climate Change Adaptation record"
+      ],
+      "documentTips": [
+        "Start Cyclone assessment only after the identity document matches the spelling held by Ministry of Climate Change Adaptation.",
+        "Keep the receipt for Met warning; local counters in Vanuatu ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cyclone assessment",
+          "steps": [
+            {
+              "title": "Confirm Cyclone assessment",
+              "body": "Check that Ministry of Climate Change Adaptation is the body that accepts Cyclone assessment for a resident of Vanuatu, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Cyclone assessment. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Cyclone assessment and save the reference number. Use it if you later ask about Resilience project."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
